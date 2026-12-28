@@ -4,6 +4,7 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
+    fileParallelism: false,
     setupFiles: ['tests/setup.js'],
     include: ['tests/unit/**/*.test.js', 'tests/integration/**/*.test.js'],
     exclude: ['tests/e2e/**/*.spec.js', 'node_modules/**'],
