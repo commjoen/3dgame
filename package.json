@@ -91,7 +91,7 @@
     "lighthouse": {
       "ws": ">=7.5.11"
     },
-    "ws": ">=8.21.0"
+    "ws": ">=8.23.4"
   },
   "browserslist": [
     "chrome >= 80",
